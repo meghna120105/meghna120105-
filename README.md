@@ -1,19 +1,18 @@
-div align="center">
+<div align="center">
 
 <!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20TypeScript%20Enthusiast%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CS%20Undergrad%20%7C%20Backend%20Dev%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=55&descSize=17" width="100%"/>
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Building+tools+that+make+information+trustworthy;TypeScript+%7C+C%2B%2B+%7C+Web+Development;Passionate+about+Fact-Checking+%26+Automation;Open+to+exciting+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=Backend+Developer+%7C+Java+%7C+Python;AI+Intern+%40+Media+Vidya+Pvt+Ltd;Building+Scalable+Systems+%26+REST+APIs;AWS+Certified+%7C+ML+%7C+NLP+Enthusiast;Open+to+SDE+Roles+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Profile Badges -->
 [![GitHub followers](https://img.shields.io/github/followers/meghna120105?label=Followers&style=social)](https://github.com/meghna120105)
 [![Profile Views](https://komarev.com/ghpvc/?username=meghna120105&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/meghna120105)
-![Open to Work](https://img.shields.io/badge/🟢_Open_to_Work-brightgreen?style=flat-square)
+![Open to Work](https://img.shields.io/badge/🟢_Open_to_SDE_Roles-brightgreen?style=flat-square)
 
 </div>
 
@@ -21,36 +20,21 @@ div align="center">
 
 ## 👩‍💻 About Me
 
-```typescript
-const meghna = {
-  name: "Meghna Mishra",
-  handle: "@meghna120105",
-  location: "Maharashtra, India 🇮🇳",
-  role: "Full-Stack Developer & Automation Engineer",
-  passion: ["Fact-Checking Tools", "Web Development", "Open Source"],
-  currentlyBuilding: "Automated news fact-checking systems for Maharashtra",
-  lookingFor: "Full-time roles in Software Development / Web Engineering",
-  funFact: "I fight misinformation with code 🛡️",
-};
+```python
+meghna = {
+    "name"       : "Meghna Mishra",
+    "university" : "MIT Art, Design and Technology University, Pune",
+    "degree"     : "B.Tech CSE – Artificial Intelligence & Analytics",
+    "grad_year"  : 2027,
+    "role"       : "Backend Developer | AI/ML Enthusiast",
+    "currently"  : "AI Intern @ Media Vidya Pvt Ltd",
+    "focus"      : ["Backend Systems", "Distributed Systems", "NLP", "Cloud (AWS)"],
+    "looking_for": "SDE Internship / Full-Time Roles",
+    "location"   : "Pune, Maharashtra, India 🇮🇳",
+}
 ```
 
-> 🎯 **I build software that matters.** From automated fact-checking platforms to full-stack web apps, I love turning complex problems into elegant solutions. Currently focused on combating misinformation through technology.
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-| Project | Tech | Description | Status |
-|--------|------|-------------|--------|
-| [🔍 AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | Automated pipeline to verify news authenticity using modern web tech | 🟢 Active |
-| [📰 MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | Fact-checking platform targeted at Maharashtra regional news | 🟢 Active |
-| [🗞️ news-fact-check](https://github.com/meghna120105/news-fact-check-) | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) | News validation and cross-referencing engine | 🟢 Active |
-| [💻 CODSOFT](https://github.com/meghna120105/CODSOFT) | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) | C++ projects from the CODSOFT internship | ✅ Complete |
-| [🌐 SCT_WD_4](https://github.com/meghna120105/SCT_WD_4) | ![Web](https://img.shields.io/badge/Web-FF6B6B?style=flat&logo=html5&logoColor=white) | Web development project from SkillCraft internship | ✅ Complete |
-
-</div>
+> 🎯 CS undergraduate (2027) with a strong foundation in **Data Structures, Algorithms, and OOP**. Proficient in **Java and Python**, experienced in building scalable applications and solving real-world problems. Passionate about **backend development, distributed systems, and AI-powered tools**.
 
 ---
 
@@ -60,24 +44,111 @@ const meghna = {
 
 **Languages**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Frameworks & Libraries**
+**Backend & Systems**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
-**Tools & Platforms**
+**AI / ML / Cloud**
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge&logo=openai&logoColor=white)
+
+**Core CS**
+
+![DSA](https://img.shields.io/badge/DSA-0052CC?style=for-the-badge&logo=leetcode&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![OS](https://img.shields.io/badge/Operating_Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🔗 URL Shortener Service
+> `Java / Python` · `REST API` · `MySQL` · `Caching` · Dec 2024 – Jul 2025
+
+- Built a **scalable URL shortening service** with unique ID generation and efficient redirection
+- Integrated **MySQL** for URL mapping storage with optimized queries for fast retrieval
+- Improved system performance using **caching techniques** and handled concurrent user requests
+- Designed with clean REST API endpoints following industry-standard practices
+
+---
+
+### 💬 Real-Time Chat Application
+> `Node.js / Python` · `WebSockets` · `Database Design` · `Auth` · Aug 2025 – Present
+
+- Built a **real-time chat app** using WebSockets for instant multi-user communication
+- Designed **database schema** for message and user data storage
+- Implemented **user authentication** for secure communication
+- Optimized **latency** for real-time message delivery under concurrent connections
+
+---
+
+### 🛡️ Automated News Fact-Checking Suite
+> `TypeScript` · `NLP` · `Machine Learning`
+
+- Built 3 TypeScript-based tools: [AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) · [MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) · [news-fact-check-](https://github.com/meghna120105/news-fact-check-)
+- Focused on combating **regional misinformation** in Maharashtra
+- Demonstrates end-to-end product ownership from design to deployment
+
+---
+
+## 💼 Experience
+
+```
+🤖  AI Intern — Media Vidya Pvt Ltd, Pune (Remote)
+    ├── Built AI-based news fact-checking & summarization systems
+    ├── Used Machine Learning and NLP to process and validate news content
+    ├── Designed data processing workflows and improved system efficiency
+    └── Worked in an agile team, contributing to feature development
+
+☁️  Virtual Intern — AICTE-AWS Academy (Remote)
+    ├── Hands-on experience with AWS services including SageMaker
+    ├── Built and deployed ML models on cloud infrastructure
+    └── Understood scalable cloud-based system design principles
+
+🎨  Graphic Designer — Cyber Shakti Cell, MIT ADT University
+    ├── Designed posters, social media content & promotional materials
+    └── Maintained consistent branding for university campaigns
+```
+
+---
+
+## 🏅 Certifications
+
+<div align="center">
+
+| Certificate | Issuer |
+|-------------|--------|
+| 🐍 Python for Data Science, AI & Development | IBM / Coursera |
+| 📊 Exploratory Data Analysis for Machine Learning | IBM / Coursera |
+| ☁️ AWS – Solution Architecture Job Simulation | AWS / Forage |
+
+</div>
+
+---
+
+## 🎓 Education
+
+```
+🏛️  MIT Art, Design and Technology University
+    Loni Kalbhor, Pune, Maharashtra
+    ├── B.Tech – Computer Science & Engineering
+    ├── Specialization: Artificial Intelligence & Analytics
+    └── Graduation: 2027
+```
 
 ---
 
@@ -94,34 +165,13 @@ const meghna = {
 
 ---
 
-## 🏆 Experience
-
-```
-🎓  Internship @ CODSOFT
-    ├── Built projects in C++ covering core DSA and OOP concepts
-    └── Strengthened problem-solving fundamentals
-
-🌐  Internship @ SkillCraft Technology
-    ├── Developed SCT_WD_4 — a full web development project
-    └── Gained hands-on experience in modern web technologies
-
-🛡️  Independent Project — Fact-Checking Suite
-    ├── Designed and built 3 TypeScript-based news fact-checking tools
-    ├── Focused on combating regional misinformation in Maharashtra
-    └── Demonstrates end-to-end product thinking and execution
-```
-
----
-
 ## 🎯 What I'm Looking For
 
-> I'm actively seeking **Full-Time / Internship** roles in:
+> I'm actively seeking **SDE Internships / Full-Time Roles** in:
+> - ⚙️ **Backend Engineering** (Java / Python / Node.js)
+> - 🤖 **AI/ML Engineering**
+> - ☁️ **Cloud & Distributed Systems**
 > - 🌐 **Full-Stack Web Development**
-> - ⚙️ **Backend Engineering (Node.js / TypeScript)**
-> - 🤖 **Automation & Developer Tooling**
-> - 📰 **Media Tech / Civic Tech**
-
-I bring strong problem-solving skills, a passion for impactful software, and a track record of shipping real projects. Let's build something meaningful together.
 
 ---
 
@@ -130,8 +180,9 @@ I bring strong problem-solving skills, a passion for impactful software, and a t
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-meghna120105-181717?style=for-the-badge&logo=github)](https://github.com/meghna120105)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/meghna-mishra-3065b62a1)
-[![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail)](mailto:meghnamishra590@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meghna_Mishra-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/meghna-mishra-3065b62a1)
+[![Email](https://img.shields.io/badge/Gmail-meghnamishra885@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:meghnamishra590@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-+91_8269460800-25D366?style=for-the-badge&logo=whatsapp)](tel:+918269460800)
 
 </div>
 
