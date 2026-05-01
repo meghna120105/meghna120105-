@@ -1,18 +1,18 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=CS%20Undergrad%20%7C%20Backend%20Dev%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=55&descSize=17" width="100%"/>
+<!-- Dark Wave Header - No special chars in URL params -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=58A6FF&animation=twinkling&fontAlignY=35&desc=CS%20Undergrad%20%7C%20Backend%20Dev%20%7C%20AI%20and%20ML%20Enthusiast&descAlignY=55&descSize=17&descColor=8b949e" width="100%"/>
 
-<!-- Typing SVG -->
+<!-- Typing Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=700&lines=Backend+Developer+%7C+Java+%7C+Python;AI+Intern+%40+Media+Vidya+Pvt+Ltd;Building+Scalable+Systems+%26+REST+APIs;AWS+Certified+%7C+ML+%7C+NLP+Enthusiast;Open+to+SDE+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&background=0D111700&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Java+%7C+Python;AI+Intern+%40+Media+Vidya+Pvt+Ltd;Building+Scalable+Systems+and+REST+APIs;AWS+Certified+%7C+ML+%7C+NLP+Enthusiast;Open+to+SDE+Roles+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/meghna120105?label=Followers&style=social)](https://github.com/meghna120105)
 [![Profile Views](https://komarev.com/ghpvc/?username=meghna120105&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/meghna120105)
-![Open to Work](https://img.shields.io/badge/🟢_Open_to_SDE_Roles-brightgreen?style=flat-square)
+![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_SDE_Roles-238636?style=flat-square)
 
 </div>
 
@@ -24,17 +24,17 @@
 meghna = {
     "name"       : "Meghna Mishra",
     "university" : "MIT Art, Design and Technology University, Pune",
-    "degree"     : "B.Tech CSE – Artificial Intelligence & Analytics",
+    "degree"     : "B.Tech CSE - Artificial Intelligence and Analytics",
     "grad_year"  : 2027,
     "role"       : "Backend Developer | AI/ML Enthusiast",
     "currently"  : "AI Intern @ Media Vidya Pvt Ltd",
-    "focus"      : ["Backend Systems", "Distributed Systems", "NLP", "Cloud (AWS)"],
+    "focus"      : ["Backend Systems", "Distributed Systems", "NLP", "Cloud AWS"],
     "looking_for": "SDE Internship / Full-Time Roles",
-    "location"   : "Pune, Maharashtra, India 🇮🇳",
+    "location"   : "Pune, Maharashtra, India",
 }
 ```
 
-> 🎯 CS undergraduate (2027) with a strong foundation in **Data Structures, Algorithms, and OOP**. Proficient in **Java and Python**, experienced in building scalable applications and solving real-world problems. Passionate about **backend development, distributed systems, and AI-powered tools**.
+> 🎯 CS undergraduate (2027) with a strong foundation in **Data Structures, Algorithms, and OOP**. Proficient in **Java and Python**, experienced in building scalable applications. Passionate about **backend development, distributed systems, and AI-powered tools**.
 
 ---
 
@@ -50,7 +50,7 @@ meghna = {
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Backend & Systems**
+**Backend and Systems**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
@@ -81,8 +81,8 @@ meghna = {
 
 - Built a **scalable URL shortening service** with unique ID generation and efficient redirection
 - Integrated **MySQL** for URL mapping storage with optimized queries for fast retrieval
-- Improved system performance using **caching techniques** and handled concurrent user requests
-- Designed with clean REST API endpoints following industry-standard practices
+- Improved performance using **caching techniques** and handled concurrent user requests
+- Designed clean REST API endpoints following industry-standard practices
 
 ---
 
@@ -99,9 +99,9 @@ meghna = {
 ### 🛡️ Automated News Fact-Checking Suite
 > `TypeScript` · `NLP` · `Machine Learning`
 
-- Built 3 TypeScript-based tools: [AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) · [MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) · [news-fact-check-](https://github.com/meghna120105/news-fact-check-)
+- [AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) · [MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) · [news-fact-check-](https://github.com/meghna120105/news-fact-check-)
 - Focused on combating **regional misinformation** in Maharashtra
-- Demonstrates end-to-end product ownership from design to deployment
+- End-to-end ownership from design to deployment
 
 ---
 
@@ -109,7 +109,7 @@ meghna = {
 
 ```
 🤖  AI Intern — Media Vidya Pvt Ltd, Pune (Remote)
-    ├── Built AI-based news fact-checking & summarization systems
+    ├── Built AI-based news fact-checking and summarization systems
     ├── Used Machine Learning and NLP to process and validate news content
     ├── Designed data processing workflows and improved system efficiency
     └── Worked in an agile team, contributing to feature development
@@ -120,7 +120,7 @@ meghna = {
     └── Understood scalable cloud-based system design principles
 
 🎨  Graphic Designer — Cyber Shakti Cell, MIT ADT University
-    ├── Designed posters, social media content & promotional materials
+    ├── Designed posters, social media content and promotional materials
     └── Maintained consistent branding for university campaigns
 ```
 
@@ -132,9 +132,9 @@ meghna = {
 
 | Certificate | Issuer |
 |-------------|--------|
-| 🐍 Python for Data Science, AI & Development | IBM / Coursera |
+| 🐍 Python for Data Science, AI and Development | IBM / Coursera |
 | 📊 Exploratory Data Analysis for Machine Learning | IBM / Coursera |
-| ☁️ AWS – Solution Architecture Job Simulation | AWS / Forage |
+| ☁️ AWS Solution Architecture Job Simulation | AWS / Forage |
 
 </div>
 
@@ -145,8 +145,8 @@ meghna = {
 ```
 🏛️  MIT Art, Design and Technology University
     Loni Kalbhor, Pune, Maharashtra
-    ├── B.Tech – Computer Science & Engineering
-    ├── Specialization: Artificial Intelligence & Analytics
+    ├── B.Tech – Computer Science and Engineering
+    ├── Specialization: Artificial Intelligence and Analytics
     └── Graduation: 2027
 ```
 
@@ -156,10 +156,10 @@ meghna = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=meghna120105&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghna120105&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=meghna120105&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghna120105&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=meghna120105&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=meghna120105&theme=github-dark-blue&hide_border=true" width="70%"/>
 
 </div>
 
@@ -167,10 +167,10 @@ meghna = {
 
 ## 🎯 What I'm Looking For
 
-> I'm actively seeking **SDE Internships / Full-Time Roles** in:
+> Actively seeking **SDE Internships / Full-Time Roles** in:
 > - ⚙️ **Backend Engineering** (Java / Python / Node.js)
 > - 🤖 **AI/ML Engineering**
-> - ☁️ **Cloud & Distributed Systems**
+> - ☁️ **Cloud and Distributed Systems**
 > - 🌐 **Full-Stack Web Development**
 
 ---
@@ -179,10 +179,10 @@ meghna = {
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-meghna120105-181717?style=for-the-badge&logo=github)](https://github.com/meghna120105)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meghna_Mishra-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/meghna-mishra-3065b62a1)
-[![Email](https://img.shields.io/badge/Gmail-meghnamishra885@gmail.com-EA4335?style=for-the-badge&logo=gmail)](mailto:meghnamishra590@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-+91_8269460800-25D366?style=for-the-badge&logo=whatsapp)](tel:+918269460800)
+[![GitHub](https://img.shields.io/badge/GitHub-meghna120105-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/meghna120105)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Meghna_Mishra-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/meghna-mishra-3065b62a1)
+[![Email](https://img.shields.io/badge/Gmail-meghnamishra885@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meghnamishra590@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91_8269460800-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+918269460800)
 
 </div>
 
@@ -190,8 +190,8 @@ meghna = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
 
-*"The best way to predict the future is to build it."* — Let's connect! 🚀
+**"The best way to predict the future is to build it."** — Lets connect! 🚀
 
 </div>
