@@ -1,18 +1,18 @@
 <div align="center">
 
-<!-- Dark Wave Header - No special chars in URL params -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1a2e,100:16213e&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=58A6FF&animation=twinkling&fontAlignY=35&desc=CS%20Undergrad%20%7C%20Backend%20Dev%20%7C%20AI%20and%20ML%20Enthusiast&descAlignY=55&descSize=17&descColor=8b949e" width="100%"/>
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Meghna%20Mishra&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=35&desc=AI%2FML%20Engineer%20%7C%20Data%20Scientist%20%7C%20NLP%20Enthusiast&descAlignY=55&descSize=17" width="100%"/>
 
-<!-- Typing Animation -->
+<!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&background=0D111700&center=true&vCenter=true&width=700&lines=Backend+Developer+%7C+Java+%7C+Python;AI+Intern+%40+Media+Vidya+Pvt+Ltd;Building+Scalable+Systems+and+REST+APIs;AWS+Certified+%7C+ML+%7C+NLP+Enthusiast;Open+to+SDE+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=750&lines=AI%2FML+Engineer+%7C+Data+Scientist;Building+Intelligent+Systems+with+Python;NLP+%7C+Deep+Learning+%7C+Computer+Vision;AWS+SageMaker+%7C+Cloud+ML+Deployments;Turning+Data+into+Decisions+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/>
 
 [![GitHub followers](https://img.shields.io/github/followers/meghna120105?label=Followers&style=social)](https://github.com/meghna120105)
 [![Profile Views](https://komarev.com/ghpvc/?username=meghna120105&color=58A6FF&style=flat-square&label=Profile+Views)](https://github.com/meghna120105)
-![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_SDE_Roles-238636?style=flat-square)
+![Open to Work](https://img.shields.io/badge/%F0%9F%9F%A2_Open_to_AI%2FML_Roles-brightgreen?style=flat-square)
 
 </div>
 
@@ -22,19 +22,21 @@
 
 ```python
 meghna = {
-    "name"       : "Meghna Mishra",
-    "university" : "MIT Art, Design and Technology University, Pune",
-    "degree"     : "B.Tech CSE - Artificial Intelligence and Analytics",
-    "grad_year"  : 2027,
-    "role"       : "Backend Developer | AI/ML Enthusiast",
-    "currently"  : "AI Intern @ Media Vidya Pvt Ltd",
-    "focus"      : ["Backend Systems", "Distributed Systems", "NLP", "Cloud AWS"],
-    "looking_for": "SDE Internship / Full-Time Roles",
-    "location"   : "Pune, Maharashtra, India",
+    "name"         : "Meghna Mishra",
+    "university"   : "MIT Art, Design and Technology University, Pune",
+    "degree"       : "B.Tech CSE - Artificial Intelligence and Analytics",
+    "grad_year"    : 2027,
+    "role"         : "AI/ML Engineer | Data Scientist",
+    "currently"    : "AI Intern @ Media Vidya Pvt Ltd",
+    "specializes_in": ["Machine Learning", "NLP", "Deep Learning",
+                       "Data Analysis", "Cloud ML (AWS)"],
+    "looking_for"  : "AI/ML Engineer | Data Scientist Roles",
+    "location"     : "Pune, Maharashtra, India",
+    "motto"        : "Turning raw data into real-world impact",
 }
 ```
 
-> 🎯 CS undergraduate (2027) with a strong foundation in **Data Structures, Algorithms, and OOP**. Proficient in **Java and Python**, experienced in building scalable applications. Passionate about **backend development, distributed systems, and AI-powered tools**.
+> 🧠 CS undergraduate specializing in **Artificial Intelligence and Analytics** (2027). Experienced in building **ML pipelines, NLP systems, and data-driven applications**. Currently working as an **AI Intern at Media Vidya Pvt Ltd**, developing news fact-checking systems using ML and NLP. AWS-certified with hands-on cloud ML deployment experience via SageMaker.
 
 ---
 
@@ -42,66 +44,102 @@ meghna = {
 
 <div align="center">
 
-**Languages**
+**Core Languages**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-**Backend and Systems**
+**ML / DL Frameworks**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=python&logoColor=white)
 
-**AI / ML / Cloud**
+**NLP and AI Tools**
+
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![spaCy](https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+**Data Science Stack**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4EACD4?style=for-the-badge&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+**Cloud and MLOps**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![SageMaker](https://img.shields.io/badge/SageMaker-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-8E44AD?style=for-the-badge&logo=openai&logoColor=white)
-
-**Core CS**
-
-![DSA](https://img.shields.io/badge/DSA-0052CC?style=for-the-badge&logo=leetcode&logoColor=white)
-![DBMS](https://img.shields.io/badge/DBMS-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![OS](https://img.shields.io/badge/Operating_Systems-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 AI/ML Projects
+
+### 🛡️ Automated News Fact-Checking System
+> `NLP` · `Machine Learning` · `TypeScript` · `Python`
+
+- Built an end-to-end **AI-powered fact-checking pipeline** to detect misinformation in news articles
+- Applied **NLP techniques** (tokenization, entity recognition, semantic similarity) to cross-verify claims
+- Developed 3 production tools: [AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) · [MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) · [news-fact-check-](https://github.com/meghna120105/news-fact-check-)
+- Focused on **regional misinformation** in Maharashtra — real-world civic tech impact
+
+---
+
+### 📰 News Summarization Engine
+> `Python` · `Transformers` · `HuggingFace` · `NLP`
+
+- Built an **abstractive and extractive summarization** system for long-form news articles
+- Fine-tuned **pre-trained transformer models** (BERT/T5) for domain-specific summarization
+- Reduced article reading time by generating concise, accurate summaries
+- Integrated into the Media Vidya AI pipeline during internship
+
+---
+
+### 📊 Exploratory Data Analysis - ML Insights
+> `Python` · `Pandas` · `Matplotlib` · `Seaborn` · `Scikit-Learn`
+
+- Conducted end-to-end **EDA on real-world datasets** — cleaning, visualization, and feature engineering
+- Built **predictive ML models** using classification and regression algorithms
+- Visualized patterns, correlations, and outliers to derive actionable business insights
+- Certified project under **IBM's EDA for Machine Learning** course
+
+---
+
+### ☁️ Cloud ML Model Deployment on AWS
+> `AWS SageMaker` · `Python` · `Cloud Computing`
+
+- Built and **deployed machine learning models** on AWS SageMaker as part of AICTE-AWS Academy
+- Designed **scalable cloud-based ML pipelines** for real-time inference
+- Gained hands-on experience in model training, tuning, and serving on cloud infrastructure
+- Understood production-grade **MLOps practices** for model lifecycle management
+
+---
 
 ### 🔗 URL Shortener Service
-> `Java / Python` · `REST API` · `MySQL` · `Caching` · Dec 2024 – Jul 2025
+> `Java` · `REST API` · `MySQL` · `Caching` · Dec 2024 – Jul 2025
 
 - Built a **scalable URL shortening service** with unique ID generation and efficient redirection
-- Integrated **MySQL** for URL mapping storage with optimized queries for fast retrieval
-- Improved performance using **caching techniques** and handled concurrent user requests
-- Designed clean REST API endpoints following industry-standard practices
+- Applied **data optimization and caching** strategies for high-throughput performance
 
 ---
 
 ### 💬 Real-Time Chat Application
-> `Node.js / Python` · `WebSockets` · `Database Design` · `Auth` · Aug 2025 – Present
+> `Node.js` · `WebSockets` · `Auth` · Aug 2025 – Present
 
-- Built a **real-time chat app** using WebSockets for instant multi-user communication
-- Designed **database schema** for message and user data storage
-- Implemented **user authentication** for secure communication
-- Optimized **latency** for real-time message delivery under concurrent connections
-
----
-
-### 🛡️ Automated News Fact-Checking Suite
-> `TypeScript` · `NLP` · `Machine Learning`
-
-- [AUTOMATION-FACT-CHECKING-OF-NEWS](https://github.com/meghna120105/AUTOMATION-FACT-CHECKING-OF-NEWS) · [MaharashtraFactCheck](https://github.com/meghna120105/MaharashtraFactCheck) · [news-fact-check-](https://github.com/meghna120105/news-fact-check-)
-- Focused on combating **regional misinformation** in Maharashtra
-- End-to-end ownership from design to deployment
+- Built a **real-time chat app** with WebSockets, user authentication, and optimized latency
 
 ---
 
@@ -109,19 +147,19 @@ meghna = {
 
 ```
 🤖  AI Intern — Media Vidya Pvt Ltd, Pune (Remote)
-    ├── Built AI-based news fact-checking and summarization systems
-    ├── Used Machine Learning and NLP to process and validate news content
-    ├── Designed data processing workflows and improved system efficiency
-    └── Worked in an agile team, contributing to feature development
+    ├── Built AI-powered news fact-checking and summarization systems
+    ├── Applied Machine Learning and NLP to validate and process news content
+    ├── Designed scalable data processing workflows
+    └── Collaborated in agile sprints, shipping features end-to-end
 
 ☁️  Virtual Intern — AICTE-AWS Academy (Remote)
-    ├── Hands-on experience with AWS services including SageMaker
-    ├── Built and deployed ML models on cloud infrastructure
-    └── Understood scalable cloud-based system design principles
+    ├── Trained and deployed ML models on AWS SageMaker
+    ├── Built cloud-based ML infrastructure for production use
+    └── Learned scalable cloud-native system design principles
 
 🎨  Graphic Designer — Cyber Shakti Cell, MIT ADT University
-    ├── Designed posters, social media content and promotional materials
-    └── Maintained consistent branding for university campaigns
+    ├── Designed data-driven visual campaigns and promotional content
+    └── Maintained consistent branding across university platforms
 ```
 
 ---
@@ -130,11 +168,11 @@ meghna = {
 
 <div align="center">
 
-| Certificate | Issuer |
-|-------------|--------|
-| 🐍 Python for Data Science, AI and Development | IBM / Coursera |
-| 📊 Exploratory Data Analysis for Machine Learning | IBM / Coursera |
-| ☁️ AWS Solution Architecture Job Simulation | AWS / Forage |
+| Certificate | Issuer | Relevance |
+|-------------|--------|-----------|
+| 🐍 Python for Data Science, AI and Development | IBM / Coursera | Core ML Skill |
+| 📊 Exploratory Data Analysis for Machine Learning | IBM / Coursera | Data Science |
+| ☁️ AWS Solution Architecture Job Simulation | AWS / Forage | Cloud ML/MLOps |
 
 </div>
 
@@ -156,10 +194,10 @@ meghna = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=meghna120105&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghna120105&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=meghna120105&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meghna120105&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" height="165"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=meghna120105&theme=github-dark-blue&hide_border=true" width="70%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=meghna120105&theme=tokyonight&hide_border=true" width="70%"/>
 
 </div>
 
@@ -167,11 +205,12 @@ meghna = {
 
 ## 🎯 What I'm Looking For
 
-> Actively seeking **SDE Internships / Full-Time Roles** in:
-> - ⚙️ **Backend Engineering** (Java / Python / Node.js)
-> - 🤖 **AI/ML Engineering**
-> - ☁️ **Cloud and Distributed Systems**
-> - 🌐 **Full-Stack Web Development**
+> Actively seeking **AI/ML Engineer and Data Scientist** roles in:
+> - 🧠 **Machine Learning Engineering**
+> - 📊 **Data Science and Analytics**
+> - 💬 **Natural Language Processing (NLP)**
+> - ☁️ **Cloud ML / MLOps (AWS)**
+> - 🔬 **AI Research and Applied AI**
 
 ---
 
@@ -190,8 +229,9 @@ meghna = {
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-**"The best way to predict the future is to build it."** — Lets connect! 🚀
+**"In God we trust; all others must bring data."** — Lets connect! 🚀
 
 </div>
+
